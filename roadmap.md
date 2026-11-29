@@ -5,4 +5,4 @@
 - [ ] Add server-side, document-grounded Gemini answers with honest missing-setup and failure states; waiting on the AI connection choice and available credits.
 - [x] Add editable speech recognition and answer playback controls for the five requested languages.
 - [x] Add focused tests, verify the live interaction, and inspect build diagnostics.
-- [ ] Commit all app changes.
+- [x] Commit all app changes.
