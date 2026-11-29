@@ -1,7 +1,8 @@
 # SUNO MVP
 
-- [ ] Build the single-screen responsive Suno chat experience and branded design tokens.
-- [ ] Add PDF upload, real text extraction, page/status display, and invalid/scanned-document handling.
-- [ ] Add server-side, document-grounded Gemini answers with honest missing-setup and failure states.
-- [ ] Add editable speech recognition and answer playback controls for the five requested languages.
-- [ ] Add focused tests, verify the live interaction, inspect build diagnostics, and commit all app changes.
+- [x] Build the single-screen responsive Suno chat experience and branded design tokens.
+- [x] Add PDF upload, real text extraction, page/status display, and invalid/scanned-document handling.
+- [ ] Add server-side, document-grounded Gemini answers with honest missing-setup and failure states; waiting on the AI connection choice and available credits.
+- [x] Add editable speech recognition and answer playback controls for the five requested languages.
+- [x] Add focused tests, verify the live interaction, and inspect build diagnostics.
+- [ ] Commit all app changes.
