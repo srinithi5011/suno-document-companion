@@ -87,6 +87,18 @@ First inspect the existing project and preserve its GitHub integration and confi
 
 This project was built with [Lovable](https://lovable.dev).
 
+## Docker
+
+Prerequisites: Docker Engine and Docker Compose v2.
+
+```sh
+docker compose up --build
+```
+
+Open [http://localhost:3000](http://localhost:3000). The container builds the existing Suno app and serves its production preview on port 3000. Stop it with `Ctrl+C` or `docker compose down`.
+
+The app starts without a `.env` file or API keys. `.env.example` is a safe template; no values are required for the main screen. PDF reading and voice features run in the browser. Document Q&A currently displays an honest setup message because an AI connection has not been configured; Docker does not provide fake answers.
+
 ## Build with Lovable
 
 Continue developing this project in the [Lovable editor](https://lovable.dev/projects/8bd4efd6-6e4a-436a-b4a7-f8cdc8fd68b4).
@@ -97,11 +109,11 @@ Continue developing this project in the [Lovable editor](https://lovable.dev/pro
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Prefer working locally? Install Bun 1.4.4, then run:
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install --frozen-lockfile
+bun run dev
 ```
+
+Create a production build with `bun run build` and preview it locally with `bun run preview`.

@@ -6,3 +6,6 @@
 - [x] Add editable speech recognition and answer playback controls for the five requested languages.
 - [x] Add focused tests, verify the live interaction, and inspect build diagnostics.
 - [x] Commit all app changes.
+- [ ] Add Docker configuration and setup documentation without changing the existing app or hosting target.
+- [ ] Verify the container and Compose startup without `.env` or AI credentials; report the original app source-line count.
+- [ ] Publish only if the container verification succeeds and the existing publishing workflow is available.

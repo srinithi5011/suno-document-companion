@@ -32,3 +32,7 @@ use the editor.
 ## Suno implementation rule
 
 - Keep the assistant on the single home screen, parse PDFs in the browser, and make all AI requests server-side; this avoids storing documents and exposing provider credentials.
+
+## Container workflow
+
+- Docker must use the existing Bun lockfile and build/preview scripts, keeping container startup aligned with the app’s current framework and hosting setup.
